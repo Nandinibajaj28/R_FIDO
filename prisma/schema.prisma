@@ -1,0 +1,37 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
+// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User{
+  id String @id @default(uuid())
+  name String
+  phone String @unique 
+  image String @default("")
+  password String
+  pin String
+  verificationCode String
+  balance Int
+  sentTransfers Transaction[] @relation(name: "fromUser")
+  recievedTransfers Transaction[] @relation(name: "toUser")
+}
+
+model Transaction{
+  id String @id @default(uuid())
+  amount Int
+  date DateTime
+  fromUserId String 
+  toUserId String 
+  from User @relation(name: "fromUser", fields: [fromUserId],references: [id])
+  to User @relation(name: "toUser",fields: [toUserId],references: [id])
+}
