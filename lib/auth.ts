@@ -55,6 +55,7 @@ export const authOptions = {
         strategy: "jwt" as const
     },
     secret: process.env.NEXTAUTH_SECRET,
+    debug: true,
     callbacks: {
         jwt: async ({ token, user }: any) => {
             if (user) {

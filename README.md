@@ -1,10 +1,10 @@
-# R-FIDO (Realtime Face Identification Outlay)
+# Initialising Optimised Identification Outlay
 
 This is a web application that enables payments using face recognition technology. The sender is identified via face recognition, and the payment is sent to the receiver's account by scanning the sender's face using the receiver's device.
 
 ## Features
 
-- **Face Recognition**: Utilizes face recognition to identify the sender during a payment transaction.
+- **Face Recognition**: Utilises face recognition to identify the sender during a payment transaction.
 - **Next.js**: Built using Next.js for both server-side and client-side rendering.
 - **PostgreSQL & Prisma**: PostgreSQL is used as the database, with Prisma as the ORM for handling database interactions.
 - **Uploadthing**: Handles image uploads for user profiles and facial data.
@@ -40,9 +40,6 @@ This is a web application that enables payments using face recognition technolog
 
 ![dashboard](./public/screenshots/beforeDashboard.png)
 
-- Face Recognition Screen
-
-![faceRecognition](./public/screenshots/faceRecog.png)
 
 - Payment Screen
 
@@ -68,7 +65,7 @@ To run this project locally, follow the instructions below:
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/utkarshm15/R-FIDO.git
+   git clone https://github.com/Nandinibajaj28/R_FIDO.git
    cd R-FIDO
    ```
 
@@ -109,7 +106,7 @@ The application will be available at http://localhost:3000.
 
 •	Create a pin for security of transactions.
 
-•	Add balance to you wallet.
+•	Add balance to your wallet.
 
 •	Scan your face to send payments to another user.
 # Project Structure
